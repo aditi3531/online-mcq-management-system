@@ -1,5 +1,3 @@
-# online-mcq-management-system
-A database-driven online assessment system built using SQL and PL/SQL, featuring automated evaluation, test management, and student performance analytics.
 # Online MCQ Test Management System
 
 A database-driven online assessment system developed using Oracle SQL and PL/SQL to streamline test management, automate evaluation and analyse student performance.
